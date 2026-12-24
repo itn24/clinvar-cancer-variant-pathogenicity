@@ -1,0 +1,4 @@
+Setting,CV ROC-AUC,CV ROC SD,CV PR-AUC
+Bio-only (shallow),0.8222,0.0286,0.7809
+Full (+ metadata),0.8658,0.03,0.8492
+Consequence flags,0.9922,0.0028,0.9885

@@ -1,0 +1,7 @@
+Setting,Model,ROC-AUC,PR-AUC,MCC@0.5,BalAcc@0.5,F1@0.5
+Gene-disjoint hold-out (Full),LogReg,0.8587,0.8247,0.6648,0.8197,0.784
+Gene-disjoint hold-out (Full),RF,0.8606,0.833,0.6831,0.8303,0.7979
+Gene-disjoint hold-out (Full),HGB,0.8635,0.8418,0.6836,0.8294,0.7966
+Gene-disjoint hold-out (Bio-only),HGB,0.8261,0.7824,0.6738,0.8221,0.7867
+Gene-disjoint hold-out (Consequence),HGB,0.99,0.9853,0.9217,0.9543,0.9512
+Random split (leaky),HGB,0.8681,0.8581,0.673,0.8232,0.7918
